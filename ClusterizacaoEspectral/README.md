@@ -1,5 +1,5 @@
 ## Spectral clustering algorithm
 
-<p align="justify"> The algorithm generates RAW groups and increases the performance of networks with hidden terminals. The spectral clustering is based on the well-known K-Means algorithm. However, unlike previous proposals found in the literature, it uses RSSI information between stations instead of their geographical locations. The proposed method is more feasible to implement in practice as RSSI information can be easily obtained in most networks unlike the geographical positions of nodes required by other K-Means based approaches.
+<p align="justify"> The R-SCRAW algorithm generates Restricted Access Window (RAW) groups to improve network performance in dense wireless networks affected by hidden terminals. It uses recursive spectral clustering based on the Fiedler vector to partition the network graph into groups. Unlike approaches that rely on the geographical locations of stations, R-SCRAW uses Received Signal Strength Indicator (RSSI) information between stations to construct the graph, making it more practical for real-world deployment. By employing recursive spectral divisions, the algorithm aims to reduce execution time while maintaining good network performance.
 
 
