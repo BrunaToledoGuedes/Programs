@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+psutil
+scikit-learn
+plotly
