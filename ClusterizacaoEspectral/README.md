@@ -1,4 +1,5 @@
-<p align="justify"> # Clusterização espectral — SCRAW e R-SCRAW
+Algoritmo de clusterização espectral
+<p align="justify"> SCRAW e R-SCRAW
 
 Este diretório contém a implementação do algoritmo de clusterização espectral associado ao mecanismo Restricted Access Window (RAW) em redes IEEE 802.11ah.
 
