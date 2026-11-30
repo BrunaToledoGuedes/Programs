@@ -1,4 +1,4 @@
-## Spectral clustering algorithm
+## Algoritmo de clusterização espectral
 
 <p align="justify"> # Clusterização espectral — SCRAW e R-SCRAW
 
