@@ -1,1 +1,1 @@
-## This repository contains the source code for a wireless network simulator, spectral clustering algorithm, and K-Means algorithm.
+## Este repositório contém o código-fonte de um simulador de rede sem fio, algoritmo de clusterização espectral e algoritmo K-Means.
